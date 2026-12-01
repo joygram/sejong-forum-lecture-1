@@ -1,0 +1,5 @@
+*_files/
+.quarto/
+codex/report.html
+practice-handout.prev.md
+error.log
