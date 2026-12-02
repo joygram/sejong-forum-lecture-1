@@ -8,7 +8,7 @@
 
 - [강연 슬라이드](https://joygram.github.io/sejong-forum-lecture-1/slides/sejong-project-briefing.html)에서는 설문과 회의록을 차례로 넣으며 보고서가 어떻게 달라지는지 따라갑니다.
 - [상세 아티클](https://joygram.github.io/sejong-forum-lecture-1/lecture-guide.html)은 같은 설문을 두고 서로 다른 판단을 내리는 회의 장면에서 시작합니다. 프로젝트 지침 예문과 결정 이후 기록을 이어 쓰는 방법까지 한 편의 글로 읽을 수 있습니다.
-- [실습 자료](https://joygram.github.io/sejong-forum-lecture-1/)와 [미리 만든 예시 화면](https://joygram.github.io/sejong-forum-lecture-1/demo/)을 함께 열 수 있습니다.
+- [실습 자료](https://joygram.github.io/sejong-forum-lecture-1/)와 [데모](https://joygram.github.io/sejong-forum-lecture-1/demo/)를 함께 열 수 있습니다.
 
 
 ## 보고서를 읽다가 멈춰야 할 문장
@@ -66,10 +66,10 @@ AI가 매번 어떻게 보고해야 하는지는 프로젝트의 **지침**에 �
 
 ## 다음 회차에도 열어 볼 자료로 남기기
 
-- 마지막 요청 = 실행과 기록 단계를 ChatGPT 사이트 기능에 맡김
-- 요청문 = [사이트 제작 요청](https://joygram.github.io/sejong-forum-lecture-1/prompt-site.html)
-- 화면에서 볼 것 = 시험한 값과 위원회가 확정한 값의 구별, 미확인으로 남긴 실행 결과
-- 사이트 메뉴가 없는 계정 = 강사 화면과 [미리 만든 예시 화면](https://joygram.github.io/sejong-forum-lecture-1/demo/)
+- 마지막 요청 = 프로젝트 지침 + 사이트 요청 → 눈으로 보는 결정 기록
+- 요청문 = [사이트 제작 요청](https://joygram.github.io/sejong-forum-lecture-1/prompt-site.html), 지침을 저장한 같은 프로젝트에서 실행
+- 화면에서 볼 것 = 지침대로 붙은 인원과 분모, 시험한 값과 확정한 값의 구별, 미확인 표시
+- [데모](https://joygram.github.io/sejong-forum-lecture-1/demo/) = 이런 화면으로 무엇을 할 수 있는지 보여 주는 용도
 
 다음 회차에는 같은 프로젝트에서 새 채팅을 열고 자료에 회차와 날짜를 붙인다. 이전 회차의 25분은 계획값으로 보존하고 그 옆에 실제 질의응답 시간과 새 설문을 기록한다. 비교 기준을 바꿀 때는 어떤 보고에서 무엇을 놓쳤는지 짧게 남긴다. 다음 담당자는 지난 결론뿐 아니라 그 결론을 다시 검토할 조건까지 이어받을 수 있다.
 
@@ -83,4 +83,4 @@ AI가 매번 어떻게 보고해야 하는지는 프로젝트의 **지침**에 �
 - 실습 3은 프로젝트에 판단 지침을 저장하고 새 채팅에서 첫 요청을 그대로 다시 보냅니다.
 - 실습 4는 회의록의 기존 편성과 고정 조건을 같은 프로젝트 채팅에 보내 기존 시간, 고정 조건, 출처가 보고에 반영되는지 확인합니다.
 - 실습 5는 위원회 결정을 알려 주고 본문과 편성표의 시간이 일치하는지 확인합니다.
-- 마지막 요청은 사이트 제작 요청을 ChatGPT 웹의 사이트 메뉴에 보내 결정 기록을 한 페이지로 만듭니다.
+- 마지막 요청은 지침을 저장한 같은 프로젝트에서 사이트 제작 요청을 보내 결정 기록을 화면으로 만듭니다.
