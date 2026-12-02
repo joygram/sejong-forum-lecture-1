@@ -165,3 +165,20 @@ body {background:var(--paper);}
   width: 180px;
   height: 54px;
 }
+
+.reveal #part-1 .part-one-question {
+  max-width: 960px;
+  margin: 34px 0 40px;
+}
+.reveal #part-1 .part-one-question p {
+  font-size: 38px;
+  line-height: 1.45;
+  word-break: keep-all;
+}
+.reveal #part-1 .column {
+  box-sizing: border-box;
+  padding: 18px 24px 0 0;
+  border-top: 3px solid #dfa158;
+}
+.reveal #part-1 .columns { justify-content: space-between; }
+.reveal #part-1 .column p { word-break: keep-all; }
