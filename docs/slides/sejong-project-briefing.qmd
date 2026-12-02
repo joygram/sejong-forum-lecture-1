@@ -1,8 +1,6 @@
 ---
 lang: ko
 pagetitle: "제12차 HUSS 초연결사회 포럼 (의사결정을 돕는 AI)"
-filters:
-  - embed-forum-evidence.lua
 format:
   revealjs:
     theme: [default, sejong-slides.scss]
