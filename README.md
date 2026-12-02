@@ -1,26 +1,22 @@
-# 같은 표, 다른 보고서 — 현직자를 위한 AI 글쓰기
+# 의사결정을 돕는 AI
 
-- 슬라이드: [slides/same-table-different-report.html](slides/same-table-different-report.html)
-- 실습지: [practice-handout.md](practice-handout.md)
-- 강연 계획: [PLAN.md](PLAN.md)
+제12차 HUSS 초연결사회 포럼 | 김호성 (한국 R사용자회)
 
-## Codex Cloud에서 바로 쓰기
+“질의응답이 짧았다”는 설문을 받았을 때, 어느 발표에서 몇 분을 옮겨야 할까요? 이 강연은 가상의 포럼 편성 사례로 시작합니다. 일반 채팅으로 받은 첫 보고를 읽고, 결정에 필요한 근거와 놓친 질문을 찾아 ChatGPT 프로젝트 지침으로 옮깁니다. 이 저장소에서 강연 개요와 실습 순서, 준비물, 발표 자료를 확인할 수 있습니다.
 
-1. chatgpt.com/codex → 설정 → 환경 → 새 환경 → 이 저장소 선택
-2. 셋업 스크립트 칸에 붙여넣기
-   ```sh
-   bash codex/setup.sh
-   ```
-3. 저장 후 새 작업에서 [codex/PROMPTS.md](codex/PROMPTS.md)의 요청을 붙여넣기
+[실습 자료 한곳에서 열기](https://joygram.github.io/sejong-forum-lecture-1/) | [발표 슬라이드](https://joygram.github.io/sejong-forum-lecture-1/slides/sejong-project-briefing.html) | [완성 데모](https://joygram.github.io/sejong-forum-lecture-1/demo/)
 
-Codex는 [AGENTS.md](AGENTS.md)를 읽고 `codex/data/inquiries.csv`와 `codex/skill.md` 기준으로
-`codex/report.qmd`를 고친 뒤 Quarto 2(`q2`)로 렌더합니다.
+## 강연에서 다루는 질문
 
-| 파일 | 역할 |
-| --- | --- |
-| `codex/data/inquiries.csv` | 월별 이용자 수와 문의 건수 |
-| `codex/skill.md` | 실습 4에서 만든 보고 지침 |
-| `codex/report.qmd` | 3줄 보고서 |
-| `codex/setup.sh` | Quarto 2 설치 |
+1. **설문으로 어디까지 판단할 수 있을까?** 참석자 80명 중 응답자는 48명입니다. 질의응답이 짧았다는 21명의 응답에서 확인한 사실과 추가로 알아야 할 것을 구분합니다.
+2. **지침을 주면 보고가 어떻게 달라질까?** 맥락, 역할, 제약, 예시를 프로젝트 지침에 담고 같은 자료와 요청으로 다시 보고받습니다. 두 보고에서 달라진 문장과 표를 찾습니다.
+3. **회의록을 더하면 어떤 선택이 가능할까?** 기존 편성표와 고정 조건을 확인하고, 일반 발표 10분을 질의응답으로 옮길 때 얻는 것과 줄어드는 것을 비교합니다.
+4. **화면이 실제 판단을 도울까?** 강사가 제작 요청과 결과를 보여 줍니다. 데모에서 권고와 확정 결정을 구별할 수 있는지 살펴보고, 다음 회차에도 판단 근거를 이어 쓰려면 무엇을 기록해야 할지 생각합니다.
 
-Quarto 2는 실험판(v0.47.0)입니다. 발표 슬라이드는 Quarto 1로 만들었습니다.
+## 준비물과 실습 순서
+
+- 인터넷에 연결된 스마트폰 또는 노트북, 프로젝트를 사용할 수 있는 ChatGPT 계정을 준비합니다.
+- [ChatGPT](https://chatgpt.com/)에서 슬라이드의 설문과 공통 요청으로 첫 보고를 받고 보관합니다.
+- 프로젝트에 판단 지침을 저장하고 같은 요청을 다시 실행합니다.
+- [실습용 회의록](https://joygram.github.io/sejong-forum-lecture-1/slides/forum-evidence.md)을 프로젝트 자료로 추가한 뒤 기존 시간, 고정 조건, 출처가 보고에 반영되는지 확인합니다. 슬라이드에서도 같은 파일을 내려받을 수 있습니다.
+- [편성안 비교 데모](https://joygram.github.io/sejong-forum-lecture-1/demo/)를 열어 두 선택지를 확인합니다. 사이트 제작은 강사 시연으로 진행합니다.
