@@ -175,6 +175,8 @@ body {background:var(--paper);}
   line-height: 1.45;
   word-break: keep-all;
 }
+.reveal :is(#part-1, #part-2) ol { margin-top: 26px; padding-top: 22px; border-top: 3px solid #dfa158; max-width: 1040px; }
+.reveal #part-2 ol li + li { margin-top: 8px; }
 .reveal #part-1 .column {
   box-sizing: border-box;
   padding: 18px 24px 0 0;
