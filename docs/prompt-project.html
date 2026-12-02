@@ -1,19 +1,40 @@
 <!doctype html>
-<html lang="ko"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>프로젝트 지침 작성</title><style>body{margin:auto;max-width:40rem;padding:1.2rem;background:#f8f6f0;color:#183b3b;font:1rem/1.6 system-ui,sans-serif}h1{line-height:1.25}textarea{display:block;box-sizing:border-box;width:100%;padding:.85rem;border:1px solid #66857b;border-radius:.4rem;font:inherit;resize:vertical}button{margin-top:.7rem;padding:.65rem 1rem;background:#18594e;color:white;border:0;border-radius:.3rem;font:inherit;cursor:pointer}a{color:#18594e}label{display:block;font-weight:bold;margin:.8rem 0 .3rem}</style><main><h1>프로젝트 지침 작성</h1><p>첫 보고에서 따로 요구했던 내용 하나를 다음에도 쓸 기준으로 적어 프로젝트 지침에 저장하세요. 새 채팅에서는 그 기준을 다시 입력하지 말고 앞 단계의 공통 요청만 보내 반영됐는지 확인하세요.</p><label for="prompt">프로젝트에 저장할 지침</label><textarea id="prompt" rows="9">운영위원회는 다음 회차의 질의응답 시간을 늘릴지 검토하고 있어요.
-사무국 보고 담당자로서 위원들이 선택할 수 있도록 현행안과 변경안을 표로 비교해 주세요.
-편성 변경을 뒷받침하는 근거와 재고할 조건을 함께 적어 주세요. 수치에는 인원, 분모, 출처를 붙이고 비교에 도움이 될 때 같은 척도로 시각화해 주세요. 자료가 부족하면 보류할 결정과 필요한 자료를 밝혀 주세요. 위원회가 선택한 안만 확정안으로 표시해 주세요.
-근거가 부족할 때는 이렇게 써 주세요. “현재 편성표가 필요합니다. 편성표를 받으면 늘릴 순서와 줄일 순서를 함께 제시하겠습니다.”</textarea><button type="button">현재 문장 복사</button> <span role="status"></span><p><a href="prompt-first.html">1부의 첫 요청 다시 보기</a></p><p><a href="https://chatgpt.com/" target="_blank" rel="noopener">ChatGPT 열기</a></p><a href="prompts.html">모든 실습 보기</a></main><script>
-const field = document.querySelector('textarea');
-const status = document.querySelector('[role=status]');
-field.addEventListener('input', () => { status.textContent = ''; });
-document.querySelector('button').addEventListener('click', async () => {
-  try {
-    await navigator.clipboard.writeText(field.value);
-    status.textContent = '현재 문장을 복사했어요.';
-  } catch {
-    field.focus();
-    field.select();
-    status.textContent = '선택된 문장을 복사하세요.';
-  }
-});
-</script></html>
+<html lang="ko">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>실습 3. 프로젝트 지침을 저장하고 다시 받기</title>
+<link rel="stylesheet" href="prompt.css">
+<main>
+<p class="step">실습 3 / 5</p>
+<h1>프로젝트 지침을 저장하고 다시 받기</h1>
+<p class="where"><strong>어디에</strong>　ChatGPT의 <strong>새 프로젝트</strong>. 지침은 프로젝트 설정에, 요청은 프로젝트 안 새 채팅에 넣어요.</p>
+
+<h2>① 프로젝트를 만들어요</h2>
+<ol>
+<li>ChatGPT 메뉴에서 <strong>프로젝트 → 새 프로젝트</strong>를 누릅니다.</li>
+<li>이름을 <strong>다음 회차 포럼 편성</strong>으로 정합니다.</li>
+<li>프로젝트 화면의 <strong>지침</strong>(⋯ 메뉴 또는 프로젝트 설정)을 엽니다.</li>
+</ol>
+
+<h2>② 지침을 붙여 넣고 저장해요</h2>
+<label for="instructions">프로젝트 지침 (내 말로 고쳐도 돼요)</label>
+<textarea id="instructions" data-prompt="instructions" rows="12"></textarea>
+<button type="button">지침 복사</button><span role="status"></span>
+
+<h2>③ 프로젝트 안 새 채팅에 첫 요청만 보내요</h2>
+<label for="first">실습 1과 같은 요청 (보완 요청은 붙이지 않아요)</label>
+<textarea id="first" data-prompt="first" rows="7"></textarea>
+<button type="button">요청문 복사</button><span role="status"></span>
+
+<h2>실습 1의 첫 보고서와 나란히 보세요</h2>
+<ul class="check">
+<li>보완을 따로 요청하지 않았는데도 인원과 분모가 붙었나요?</li>
+<li>“현재 편성표가 필요합니다”처럼 보류하는 문장이 나왔나요?</li>
+<li>현행안과 변경안을 표로 비교했나요, 아니면 비교를 보류했나요?</li>
+</ul>
+<p>빠진 것이 있으면 지침의 해당 문장을 더 구체적으로 고쳐 저장하고, 새 채팅에서 같은 요청을 다시 보내세요. 두 보고서가 비슷하면 비슷하다고 적어 두면 됩니다.</p>
+
+<nav><a href="prompt-refine.html">← 실습 2</a><a href="prompt-minutes.html">실습 4 →</a></nav>
+</main>
+<script src="prompt.js"></script>
+</html>

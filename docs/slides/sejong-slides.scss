@@ -183,6 +183,12 @@ body {background:var(--paper);}
 .reveal #part-1 .columns { justify-content: space-between; }
 .reveal #part-1 .column p { word-break: keep-all; }
 
+.reveal .bar-example { margin: 0 0 18px; }
+.reveal .bar-example div { display: grid; grid-template-columns: 250px 1fr 170px; gap: 16px; align-items: center; font-size: 22px; margin-bottom: 8px; }
+.reveal .bar-example i { display: block; height: 24px; background: #e3e9e0; border-radius: 6px; overflow: hidden; }
+.reveal .bar-example b { display: block; height: 100%; background: #205951; }
+.reveal .bar-example em { font-style: normal; font-weight: 650; }
+
 .reveal .instruction-example table { table-layout: fixed; width: 100%; }
 .reveal .instruction-example table col:first-child { width: 28% !important; }
 .reveal .instruction-example table col:last-child { width: 72% !important; }
