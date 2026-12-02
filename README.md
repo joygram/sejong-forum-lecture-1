@@ -4,7 +4,12 @@
 
 “질의응답이 짧았다”는 설문을 받았을 때, 어느 발표에서 몇 분을 옮겨야 할까요? 이 강연은 가상의 포럼 편성 사례로 시작합니다. 일반 채팅으로 받은 첫 보고를 읽고, 결정에 필요한 근거와 놓친 질문을 찾아 ChatGPT 프로젝트 지침으로 옮깁니다. 이 저장소에서 강연 개요와 실습 순서, 준비물, 발표 자료를 확인할 수 있습니다.
 
-[독립 문서로 강연 해설 읽기](https://joygram.github.io/sejong-forum-lecture-1/lecture-guide.html) | [실습 자료 한곳에서 열기](https://joygram.github.io/sejong-forum-lecture-1/) | [발표 슬라이드](https://joygram.github.io/sejong-forum-lecture-1/slides/sejong-project-briefing.html) | [완성 데모](https://joygram.github.io/sejong-forum-lecture-1/demo/)
+## 강연 자료 읽기
+
+- [강연 슬라이드](https://joygram.github.io/sejong-forum-lecture-1/slides/sejong-project-briefing.html)에서는 설문과 회의록을 차례로 넣으며 보고서가 어떻게 달라지는지 따라갑니다.
+- [상세 아티클](https://joygram.github.io/sejong-forum-lecture-1/lecture-guide.html)은 같은 설문을 두고 서로 다른 판단을 내리는 회의 장면에서 시작합니다. 연구 근거와 프로젝트 지침 예문, 결정 이후 기록을 이어 쓰는 방법까지 한 편의 글로 읽을 수 있습니다.
+- [실습 자료](https://joygram.github.io/sejong-forum-lecture-1/)와 [완성 데모](https://joygram.github.io/sejong-forum-lecture-1/demo/)를 함께 열 수 있습니다.
+
 
 ## 보고서를 읽다가 멈춰야 할 문장
 
