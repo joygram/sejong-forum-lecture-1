@@ -60,7 +60,7 @@ AI의 권고를 읽고 내가 놓친 질문을 찾아, 다음 보고서에도 �
 
 
 ::: {.qr-panel}
-[![](assets/forum-chatgpt-qr.png){width=180px fig-alt="ChatGPT 열기"}](https://chatgpt.com/)
+[![](assets/qr-first.png){width=180px fig-alt="처음 받은 설문 프롬프트 복사"}](https://joygram.github.io/sejong-forum-lecture-1/prompts.html#first)
 :::
 
 ::: {.notes}
@@ -135,7 +135,7 @@ AI의 권고를 읽고 내가 놓친 질문을 찾아, 다음 보고서에도 �
 
 
 ::: {.qr-panel}
-[![](assets/forum-chatgpt-qr.png){width=180px fig-alt="ChatGPT 열기"}](https://chatgpt.com/)
+[![](assets/qr-survey.png){width=180px fig-alt="공통 과제로 보고받기 프롬프트 복사"}](https://joygram.github.io/sejong-forum-lecture-1/prompts.html#survey)
 :::
 
 ::: {.notes}
@@ -207,7 +207,7 @@ ChatGPT 프로젝트는 이 세 가지를 한 작업 공간에 모아 두는 기
 
 
 ::: {.qr-panel}
-[![](assets/forum-chatgpt-qr.png){width=180px fig-alt="ChatGPT 열기"}](https://chatgpt.com/)
+[![](assets/qr-project.png){width=180px fig-alt="프로젝트 지침 적용 프롬프트 복사"}](https://joygram.github.io/sejong-forum-lecture-1/prompts.html#project)
 :::
 
 ::: {.notes}
@@ -226,7 +226,7 @@ ChatGPT 프로젝트는 이 세 가지를 한 작업 공간에 모아 두는 기
 
 
 ::: {.qr-panel}
-[![](assets/forum-chatgpt-qr.png){width=180px fig-alt="ChatGPT 열기"}](https://chatgpt.com/)
+[![](assets/qr-minutes.png){width=180px fig-alt="회의록을 추가한 뒤 보고받기 프롬프트 복사"}](https://joygram.github.io/sejong-forum-lecture-1/prompts.html#minutes)
 :::
 
 ::: {.notes}
