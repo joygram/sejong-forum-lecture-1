@@ -4,7 +4,7 @@
 
 “질의응답이 짧았다”는 설문을 받았을 때, 어느 발표에서 몇 분을 옮겨야 할까요? 이 강연은 가상의 포럼 편성 사례로 시작합니다. 일반 채팅으로 받은 첫 보고를 읽고, 결정에 필요한 근거와 놓친 질문을 찾아 ChatGPT 프로젝트 지침으로 옮깁니다. 이 저장소에서 강연 개요와 실습 순서, 준비물, 발표 자료를 확인할 수 있습니다.
 
-[실습 자료 한곳에서 열기](https://joygram.github.io/sejong-forum-lecture-1/) | [발표 슬라이드](https://joygram.github.io/sejong-forum-lecture-1/slides/sejong-project-briefing.html) | [완성 데모](https://joygram.github.io/sejong-forum-lecture-1/demo/)
+[독립 문서로 강연 해설 읽기](https://joygram.github.io/sejong-forum-lecture-1/lecture-guide.html) | [실습 자료 한곳에서 열기](https://joygram.github.io/sejong-forum-lecture-1/) | [발표 슬라이드](https://joygram.github.io/sejong-forum-lecture-1/slides/sejong-project-briefing.html) | [완성 데모](https://joygram.github.io/sejong-forum-lecture-1/demo/)
 
 ## 보고서를 읽다가 멈춰야 할 문장
 
@@ -64,5 +64,3 @@ Lee 등의 연구는 지식노동자 319명이 보고한 생성형 AI 사용 사
 - 프로젝트에 판단 지침을 저장하고 같은 요청을 다시 실행합니다.
 - [실습용 회의록](https://joygram.github.io/sejong-forum-lecture-1/slides/forum-evidence.md)을 프로젝트 자료로 추가한 뒤 기존 시간, 고정 조건, 출처가 보고에 반영되는지 확인합니다. 슬라이드에서도 같은 파일을 내려받을 수 있습니다.
 - [편성안 비교 데모](https://joygram.github.io/sejong-forum-lecture-1/demo/)를 열어 두 선택지를 확인합니다. 사이트 제작은 강사 시연으로 진행합니다.
-
-데스크톱에서 발표 슬라이드를 연 뒤 **S** 키를 누르면 현재 장의 상세 노트를 읽을 수 있습니다.
