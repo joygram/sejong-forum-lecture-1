@@ -182,3 +182,9 @@ body {background:var(--paper);}
 }
 .reveal #part-1 .columns { justify-content: space-between; }
 .reveal #part-1 .column p { word-break: keep-all; }
+
+.reveal .instruction-example table { table-layout: fixed; width: 100%; }
+.reveal .instruction-example table col:first-child { width: 28% !important; }
+.reveal .instruction-example table col:last-child { width: 72% !important; }
+.reveal .instruction-example table :is(th, td):first-child { width: 28%; }
+.reveal .instruction-example > p { max-width: 86%; }
