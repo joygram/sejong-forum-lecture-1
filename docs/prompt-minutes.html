@@ -1,0 +1,16 @@
+<!doctype html>
+<html lang="ko"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>회의록으로 근거 확인</title><style>body{margin:auto;max-width:40rem;padding:1.2rem;background:#f8f6f0;color:#183b3b;font:1rem/1.6 system-ui,sans-serif}h1{line-height:1.25}textarea{display:block;box-sizing:border-box;width:100%;padding:.85rem;border:1px solid #66857b;border-radius:.4rem;font:inherit;resize:vertical}button{margin-top:.7rem;padding:.65rem 1rem;background:#18594e;color:white;border:0;border-radius:.3rem;font:inherit;cursor:pointer}a{color:#18594e}label{display:block;font-weight:bold;margin:.8rem 0 .3rem}</style><main><h1>회의록으로 근거 확인</h1><p>회의록을 프로젝트에 올리고 같은 공통 요청으로 보고를 받으세요. 이어서 아래 질문을 고쳐 보내면 근거를 대조할 수 있어요.</p><a href="slides/forum-evidence.md" download>실습 회의록 받기</a><label for="prompt">보고를 받은 뒤 보낼 확인 질문</label><textarea id="prompt" rows="9">방금 만든 보고서에서 회의록을 추가한 뒤에야 확인할 수 있게 된 내용을 찾아 줘. 기존 편성 시간과 유지해야 할 조건이 회의록 어느 절에 있는지 적고, 운영위원회가 아직 선택해야 할 사항은 따로 표시해 줘.</textarea><button type="button">현재 문장 복사</button> <span role="status"></span><p><a href="prompt-survey.html">공통 요청 다시 보기</a></p><p><a href="https://chatgpt.com/" target="_blank" rel="noopener">ChatGPT 열기</a></p><a href="prompts.html">모든 실습 보기</a></main><script>
+const field = document.querySelector('textarea');
+const status = document.querySelector('[role=status]');
+field.addEventListener('input', () => { status.textContent = ''; });
+document.querySelector('button').addEventListener('click', async () => {
+  try {
+    await navigator.clipboard.writeText(field.value);
+    status.textContent = '현재 문장을 복사했어요.';
+  } catch {
+    field.focus();
+    field.select();
+    status.textContent = '선택된 문장을 복사하세요.';
+  }
+});
+</script></html>

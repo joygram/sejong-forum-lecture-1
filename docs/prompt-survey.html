@@ -1,0 +1,18 @@
+<!doctype html>
+<html lang="ko"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>같은 설문으로 보고서 비교</title><style>body{margin:auto;max-width:40rem;padding:1.2rem;background:#f8f6f0;color:#183b3b;font:1rem/1.6 system-ui,sans-serif}h1{line-height:1.25}textarea{display:block;box-sizing:border-box;width:100%;padding:.85rem;border:1px solid #66857b;border-radius:.4rem;font:inherit;resize:vertical}button{margin-top:.7rem;padding:.65rem 1rem;background:#18594e;color:white;border:0;border-radius:.3rem;font:inherit;cursor:pointer}a{color:#18594e}label{display:block;font-weight:bold;margin:.8rem 0 .3rem}</style><main><h1>같은 설문으로 보고서 비교</h1><p>팀에서 사용할 공통 요청을 정하세요. 이후 결과를 비교할 때는 여기서 정한 문장을 그대로 쓰세요.</p><label for="prompt">팀의 공통 요청</label><textarea id="prompt" rows="9">참석자 80명 중 48명이 설문에 응답했어요. 응답자 중 36명은 사례 분석이 유익했다고, 21명은 질의응답이 짧았다고 답했어요.
+
+사례 속 운영위원회가 다음 회차 편성안을 결정할 수 있도록 이 자료로 한 쪽 보고서를 써 주세요.</textarea><button type="button">현재 문장 복사</button> <span role="status"></span><p><a href="https://chatgpt.com/" target="_blank" rel="noopener">ChatGPT 열기</a></p><a href="prompts.html">모든 실습 보기</a></main><script>
+const field = document.querySelector('textarea');
+const status = document.querySelector('[role=status]');
+field.addEventListener('input', () => { status.textContent = ''; });
+document.querySelector('button').addEventListener('click', async () => {
+  try {
+    await navigator.clipboard.writeText(field.value);
+    status.textContent = '현재 문장을 복사했어요.';
+  } catch {
+    field.focus();
+    field.select();
+    status.textContent = '선택된 문장을 복사하세요.';
+  }
+});
+</script></html>
