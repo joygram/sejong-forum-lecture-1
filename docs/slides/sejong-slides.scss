@@ -189,6 +189,10 @@ body {background:var(--paper);}
 .reveal .bar-example b { display: block; height: 100%; background: #205951; }
 .reveal .bar-example em { font-style: normal; font-weight: 650; }
 
+.reveal .slides section.stage-table table { font-size: 21px; }
+.reveal .slides section.stage-table table td:last-child { white-space: nowrap; }
+.reveal .slides section#procedure table td:last-child { white-space: normal; width: 40%; }
+
 .reveal .instruction-example table { table-layout: fixed; width: 100%; }
 .reveal .instruction-example table col:first-child { width: 28% !important; }
 .reveal .instruction-example table col:last-child { width: 72% !important; }

@@ -5,6 +5,9 @@
 - 제목 = 의사결정을 돕는 AI
 - 강사 = 김호성 (한국 R사용자회)
 - 사례 = 가상 포럼 편성. 참석 80명, 응답 48명, 사례 분석 유익 36명, 질의응답 짧음 21명
+- 목표 = 결정의 어느 단계를 AI에게 보강하게 하고 어떤 절차로 하는지의 개념과 실습 (프롬프트 요령 아님)
+- 개념 축 = 정보 수집, 정보 분석, 결정 선택, 실행과 기록 (Parasuraman 외 2000)
+- 절차 근거 = Vaccaro 외 2024, Buçinca 외 2021, Sharma 외 2023
 - 슬라이드 정본 = `docs/slides/sejong-project-briefing.qmd` → 렌더본 `.html`
 - 요청문 정본 = `docs/prompt.js` → `docs/prompt-*.html`이 받아 표시
 - 실습 순서 안내 = `README.md`, `docs/prompts.html`
