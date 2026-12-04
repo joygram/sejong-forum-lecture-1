@@ -221,7 +221,7 @@ Vaccaro, Almaatouq, Malone (2024), When combinations of humans and AI are useful
 
 > 운영위원회 회의록 발췌야. (위 표의 내용)
 >
-> 회의록 조건을 지키면서 현행 유지, 일반 발표에서 질의응답으로 5분 이동, 10분 이동을 비교해 줘. 안마다 발표와 질의응답 시간, 전체 합계, 결정 전에 확인할 점을 보여 줘. 5분과 10분은 비교용이고, 최종안은 위원회가 고를게.
+> 비슷한 포럼에서 질의응답 시간을 바꾼 사례를 찾아, 현행안과 5분, 10분 이동안의 기대 효과와 부작용을 비교해 줘. 출처와 이번 포럼에 적용할 때의 한계도 짧게 적어 줘.
 
 ::: {.qr-panel}
 [![](assets/qr-minutes.png){width=180px fig-alt="회의록을 추가한 뒤 보고받기 프롬프트 복사"}](https://joygram.github.io/sejong-forum-lecture-1/prompt-minutes.html)
@@ -252,7 +252,7 @@ QR에서 조건과 요청을 함께 복사한다. 조건을 주기 전과 후에
 ## 마무리하며 {.forum-qr-practice}
 
 ::: {.qr-panel}
-[![포럼 의사결정 사이트 QR 코드](assets/qr-final-demo.png){width=180px}](https://forum-12.keenstrawberry16.chatgpt.site)
+[![포럼 의사결정 사이트 QR 코드](assets/qr-final-demo.png){width=180px}](https://forum.keenstrawberry16.chatgpt.site)
 :::
 
 **무엇을 맡겼나요?**　정보 분석과 선택지 계산은 AI에게 보강을 맡겼어요. 빠진 자료를 채우는 일과 선택은 사람이 했어요.
