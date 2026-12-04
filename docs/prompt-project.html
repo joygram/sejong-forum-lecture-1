@@ -2,40 +2,29 @@
 <html lang="ko">
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
-<title>실습 3. 프로젝트 지침을 저장하고 다시 받기</title>
+<title>실습 3. 이거 프로젝트 지침으로 만들어 줘</title>
 <link rel="stylesheet" href="prompt.css">
 <main>
 <p class="step">실습 3 / 5　다음 회차에도 쓸 기준 남기기</p>
-<h1>프로젝트 지침을 저장하고 다시 받기</h1>
-<p class="where"><strong>어디에</strong>　ChatGPT의 <strong>새 프로젝트</strong>. 지침은 프로젝트 설정에, 요청은 프로젝트 안 새 채팅에 넣어요.</p>
+<h1>이거 프로젝트 지침으로 만들어 줘</h1>
+<p class="where"><strong>어디에</strong>　보고서를 검토한 <strong>같은 채팅</strong>에서 요청하고, 받은 지침을 새 프로젝트에 저장해요.</p>
 
-<h2>① 프로젝트를 만들어요</h2>
-<ol>
-<li>ChatGPT 메뉴에서 <strong>프로젝트 → 새 프로젝트</strong>를 누릅니다.</li>
-<li>이름을 <strong>포럼 운영위원회</strong>로 정합니다.</li>
-<li>프로젝트 화면의 <strong>지침</strong>(⋯ 메뉴 또는 프로젝트 설정)을 엽니다.</li>
-</ol>
-
-<h2>② 지침을 붙여 넣고 저장해요</h2>
-<p>분석, 수집, 선택, 기록으로 일을 나눠 지침을 써요. 수치가 바뀌어도 쓸 수 있는 문장만 남겨요.</p>
-<label for="instructions">프로젝트 지침 (내 말로 고쳐도 돼요)</label>
-<textarea id="instructions" data-prompt="instructions" rows="8"></textarea>
-<button type="button">지침 복사</button><span role="status"></span>
-
-<h2>③ 프로젝트 안 새 채팅에 첫 요청만 보내요</h2>
-<label for="first">실습 1과 같은 요청 (보완 요청은 붙이지 않아요)</label>
-<textarea id="first" data-prompt="first" rows="9"></textarea>
+<h2>① 같은 채팅에서 지침 만들기</h2>
+<label for="make-instructions">프로젝트 지침을 만들어 달라는 요청</label>
+<textarea id="make-instructions" data-prompt="makeInstructions" rows="3"></textarea>
 <button type="button">요청문 복사</button><span role="status"></span>
 
-<h2>실습 1의 첫 보고서와 나란히 보세요</h2>
-<ul class="check">
-<li>보완을 따로 요청하지 않았는데도 인원과 분모가 붙었나요?</li>
-<li>빠진 자료와 그 자료가 필요한 이유를 밝혔나요?</li>
-<li>자료가 부족한데도 편성안을 확정해 버리지는 않았나요?</li>
-</ul>
-<p>빠진 것이 있으면 지침의 해당 문장을 더 구체적으로 고쳐 저장하고, 새 채팅에서 같은 요청을 다시 보내세요. 두 보고서가 비슷하면 비슷하다고 적어 두면 됩니다.</p>
+<h2>② 새 프로젝트에 지침 저장하기</h2>
+<p>‘포럼 운영위원회’ 프로젝트를 만들어요. 답에서 다음 회차에도 적용할 문장을 골라 프로젝트 지침에 저장하세요.</p>
+<details id="saved-instructions">
+<summary>준비된 프로젝트 지침 보기</summary>
+<label for="instructions">보고서 작성 및 통계 검증 지침</label>
+<textarea id="instructions" data-prompt="instructions" rows="10"></textarea>
+<button type="button">프로젝트 지침 복사</button><span role="status"></span>
+</details>
+<p>실습 4에서는 이 프로젝트 안에서 새 채팅을 열고 실습 1에서 받은 보고서를 붙여 넣어요.</p>
 
 <nav><a href="prompt-refine.html#revision">← 실습 2</a><a href="prompt-minutes.html">실습 4 →</a></nav>
 </main>
-<script src="prompt.js?v=no-middle-dot"></script>
+<script src="prompt.js?v=report-guidelines"></script>
 </html>

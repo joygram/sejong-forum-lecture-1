@@ -2,7 +2,7 @@
 <html lang="ko">
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
-<title>실습 2. 근거가 보이도록 보완하기</title>
+<title>실습 2. 첫 보고서 검토하기</title>
 <link rel="stylesheet" href="prompt.css">
 <style>
 #revision { display: none; }
@@ -10,7 +10,7 @@ main:has(#revision:target) #diagnose { display: none; }
 #revision:target { display: block; }
 </style>
 <main>
-<p class="step">실습 2 / 5　정보 분석을 AI에게 보강하게 하기</p>
+<p class="step">실습 2 / 5　첫 보고서 검토하기</p>
 <h1>근거가 보이도록 보완하기</h1>
 <p class="where"><strong>어디에</strong>　실습 1에서 첫 보고서를 받은 <strong>같은 채팅</strong></p>
 
@@ -20,14 +20,14 @@ main:has(#revision:target) #diagnose { display: none; }
 <label for="diagnose-text">부족한 부분을 짚는 요청</label>
 <textarea id="diagnose-text" data-prompt="diagnose" rows="4"></textarea>
 <button type="button">요청문 복사</button><span role="status"></span>
-<nav><a href="prompt-first.html">← 이전: 첫 보고서</a><a href="prompts.html">전체 실습</a><a href="#revision">다음: 보고서 보완 →</a></nav>
+<nav><a href="prompt-first.html">← 이전: 첫 보고서</a><a href="prompts.html">전체 실습</a><a href="#revision">다음: 통계 확인 →</a></nav>
 </section>
 
 <section id="revision">
 <h2>이 보고서의 통계는 올바른가?</h2>
 <p>첫 보고서를 받은 같은 채팅에 아래 요청을 보내세요.</p>
 <label for="refine">보완 요청</label>
-<textarea id="refine" data-prompt="refine" rows="9"></textarea>
+<textarea id="refine" data-prompt="refine" rows="4"></textarea>
 <button type="button">요청문 복사</button><span role="status"></span>
 
 <h2>답에서 확인해 보세요</h2>
@@ -36,5 +36,5 @@ main:has(#revision:target) #diagnose { display: none; }
 <nav><a href="#diagnose">← 이전: 부족한 점 짚기</a><a href="prompts.html">전체 실습</a><a href="prompt-project.html">다음: 실습 3 →</a></nav>
 </section>
 </main>
-<script src="prompt.js?v=check-statistics"></script>
+<script src="prompt.js?v=short-statistics"></script>
 </html>
