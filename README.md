@@ -8,7 +8,7 @@
 
 - [강연 슬라이드](https://joygram.github.io/sejong-forum-lecture-1/slides/sejong-project-briefing.html)에서는 설문과 회의록을 차례로 넣으며 보고서가 어떻게 달라지는지 따라갑니다.
 - [상세 아티클](https://joygram.github.io/sejong-forum-lecture-1/lecture-guide.html)은 같은 설문을 두고 서로 다른 판단을 내리는 회의 장면에서 시작합니다. 프로젝트 지침 예문과 결정 이후 기록을 이어 쓰는 방법까지 한 편의 글로 읽을 수 있습니다.
-- [실습 자료](https://joygram.github.io/sejong-forum-lecture-1/)와 [데모](https://joygram.github.io/sejong-forum-lecture-1/demo/)를 함께 열 수 있습니다.
+- [실습 자료](https://joygram.github.io/sejong-forum-lecture-1/)와 [데모](https://forum-12.keenstrawberry16.chatgpt.site)를 함께 열 수 있습니다.
 
 
 ## 보고서를 읽다가 멈춰야 할 문장
@@ -72,7 +72,7 @@
 ## 다음 회차에도 열어 볼 자료로 남기기
 
 - 화면에서 볼 것 = 지침대로 붙은 인원과 분모, 시험한 값과 확정한 값의 구별, 미확인 표시
-- [데모](https://joygram.github.io/sejong-forum-lecture-1/demo/) = 강사가 준비한 완성 화면으로 강연 마무리
+- [데모](https://forum-12.keenstrawberry16.chatgpt.site) = 강사가 준비한 완성 화면으로 강연 마무리
 
 다음 회차에는 같은 프로젝트에서 새 채팅을 열고 자료에 회차와 날짜를 붙인다. 이전 회차의 25분은 계획값으로 보존하고 그 옆에 실제 질의응답 시간과 새 설문을 기록한다. 비교 기준을 바꿀 때는 어떤 보고에서 무엇을 놓쳤는지 짧게 남긴다. 다음 담당자는 지난 결론뿐 아니라 그 결론을 다시 검토할 조건까지 이어받을 수 있다.
 

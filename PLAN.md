@@ -11,7 +11,6 @@
 - 슬라이드 정본 = `docs/slides/sejong-project-briefing.qmd` → 렌더본 `.html`
 - 요청문 정본 = `docs/prompt.js` → `docs/prompt-*.html`이 받아 표시
 - 실습 순서 안내 = `README.md`, `docs/prompts.html`
-- 데모 원본 = `docs/demo/source.zip`
 
 ### 실습 흐름
 
@@ -22,14 +21,13 @@
 | 3 지침 저장 후 재요청 | 새 프로젝트의 새 채팅 | `prompt-project` | 보완 요청 없이 나온 근거 |
 | 4 편성 조건 추가 | 같은 프로젝트 채팅 | `prompt-minutes` | 35분, 15분, 회의록 절 출처 |
 | 5 결정 반영 | 같은 프로젝트 채팅 | `prompt-decision` | 25분씩, 합계 90분, 본문과 표 일치 |
-| 데모 | 강사 화면, `docs/demo/` | QR | 이런 화면으로 할 수 있는 일 |
+| 데모 | 강사 화면 | QR | 이런 화면으로 할 수 있는 일 |
 
 ### 강연 전 점검
 
 - 실습 1~5를 실제 ChatGPT에서 1회 실행 → 실습 3의 보류 문장 출현 확인
 - 스마트폰 앱에서 프로젝트 지침 메뉴 위치 확인 → `prompt-project` 문구와 대조
 - 프로젝트 채팅의 링크 공유 가능 여부 확인 → 불가 시 본문 복사 제출
-- `docs/demo/` = 무엇을 할 수 있는지 보여 주는 데모 (Quarto와 Plotly로 제작)
 
 ## 후속 강연 후보 — Codex Cloud + Quarto 2 (2026-11-27 조사)
 

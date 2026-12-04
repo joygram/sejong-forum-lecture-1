@@ -1352,23 +1352,23 @@ display:block!important;
 </div>
 </section>
 <section id="procedure" class="slide level2">
-<h2>개념 2. 과의존과 동조</h2>
+<h2>개념 2. 동조와 과의존</h2>
 <p>AI와 함께한다고 결정이 저절로 좋아지지는 않아요. 서로에게 쏠리는 두 가지 현상을 알아 둬요.</p>
 <div class="before-after">
-<div class="ba-cell">
-<p><strong>과의존</strong>　사람이 AI 쪽으로 쏠려요.</p>
-<p>AI의 권고가 틀렸을 때도 확인 없이 따르는 것이에요.</p>
-<p><strong>우리 사례</strong>　“사례 분석을 줄이자”는 제안을 근거도 보지 않고 회의에 올려요.</p>
-<p><strong>막으려면</strong>　권고를 받으면 지지 근거와 재고 근거를 함께 봐요.</p>
-</div>
 <div class="ba-cell">
 <p><strong>동조</strong>　AI가 사람 쪽으로 쏠려요.</p>
 <p>사용자가 먼저 밝힌 의견에 맞춰 답하는 것이에요.</p>
 <p><strong>우리 사례</strong>　“10분 늘려 줘”라고 하면 10분이 옳다는 보고서가 돌아와요.</p>
 <p><strong>막으려면</strong>　결론을 먼저 말하지 않아요. 결정한 뒤에 결정이라고 알려요.</p>
 </div>
+<div class="ba-cell">
+<p><strong>과의존</strong>　사람이 AI 쪽으로 쏠려요.</p>
+<p>AI의 권고가 틀렸을 때도 확인 없이 따르는 것이에요.</p>
+<p><strong>우리 사례</strong>　“사례 분석을 줄이자”는 제안을 근거도 보지 않고 회의에 올려요.</p>
+<p><strong>막으려면</strong>　권고를 받으면 지지 근거와 재고 근거를 함께 봐요.</p>
 </div>
-<p><span class="reference-note">Vaccaro 등 2024 (사람과 AI의 결합), Buçinca 등 2021 (과의존), Sharma 등 2023 (동조)</span></p>
+</div>
+<p><span class="reference-note">Vaccaro 등 2024 (사람과 AI의 결합), Sharma 등 2023 (동조), Buçinca 등 2021 (과의존)</span></p>
 <aside class="notes">
 <p>먼저 두 용어를 사례로 설명한다. 과의존은 사람이 AI의 권고를 틀렸을 때도 따르는 것이고, 동조는 AI가 사용자의 의견에 맞춰 답하는 것이다. 둘 다 서로의 오류를 걸러 주지 못하게 만든다. 사람과 AI를 합친 성과는 사람 혼자보다 높았지만 평균적으로 둘 중 나은 쪽에는 못 미쳤다는 메타분석을 배경으로 소개한다. 이 메타분석이 원인을 과의존과 동조로 지목한 것은 아니다. Vaccaro, Almaatouq, Malone (2024), When combinations of humans and AI are useful, Nature Human Behaviour 8, 2293-2303, https://doi.org/10.1038/s41562-024-02024-1 . 2020년 1월부터 2023년 6월까지의 실험 106건, 효과크기 370개. 사람이 AI보다 잘하는 과제에서는 결합의 이득이, AI가 더 잘하는 과제에서는 손실이 나타났다. Buçinca, Malaya, Gajos (2021), To Trust or to Think, Proc. ACM HCI 5 (CSCW1), https://doi.org/10.1145/3449287 . 참가자들은 과의존을 가장 많이 줄인 설계를 가장 낮게 평가했다. Sharma 등 (2023), Towards Understanding Sycophancy in Language Models, https://arxiv.org/abs/2310.13548 . 2023년 당시 모델 다섯 종을 평가했고 현재 모델의 정도는 다를 수 있다. Buçinca 등의 실험(199명)에서는 권고를 받아들이기 전에 스스로 생각하게 만든 설계가 과의존을 줄였지만 없애지는 못했다. 세 연구 모두 포럼 편성 과제를 다루지 않았다. 우리 사례와 막는 방법은 연구 결과를 이 강연에 옮긴 적용이다.</p>
 <style type="text/css">
@@ -1383,26 +1383,18 @@ overflow: hidden!important;
 display:block!important;
 }</style></aside>
 </section>
-<section id="실습-2.-정보-분석을-ai에게-보강하게-해요" class="slide level2 forum-qr-practice">
-<h2>실습 2. 정보 분석을 AI에게 보강하게 해요</h2>
+<section id="실습-2.-이-보고서의-통계는-올바른가" class="slide level2 forum-qr-practice">
+<h2>실습 2. 이 보고서의 통계는 올바른가?</h2>
+<p>보고서의 제안을 받아들이기 전에, 근거로 쓰인 통계부터 확인해요.</p>
 <blockquote>
-<p>참석자 전체 기준으로 보여 줘.</p>
+<p>이 보고서의 통계는 맞아? 숫자와 분모를 확인하고, 설문 결과를 과하게 해석한 부분이 있는지 짚어 줘.</p>
 </blockquote>
-<div style="font-size:20px;margin:16px 0">
-<p style="font-size:20px;margin:0 0 6px"><strong>전체 참석자 80명, 설문 응답 48명(60%)</strong></p>
-<div style="display:grid;grid-template-columns:21fr 27fr 32fr;text-align:center;border-radius:8px;overflow:hidden">
-<span style="background:#205951;color:white;padding:9px 0">짧다고 응답 21명</span>
-<span style="background:#cce0d8;padding:9px 0">나머지 응답자 27명</span>
-<span style="background:#eee4d5;padding:9px 0">미응답 32명</span>
-</div>
-</div>
-<p><strong>43.8%는 응답자 기준(21/48)이에요.</strong> 나머지 응답자가 만족했는지, 미응답자는 어떻게 느꼈는지 알 수 없어요.</p>
-<p><strong>처음 답과 수정본을 나란히 보세요.</strong> 아직 보류할 결정은 무엇이고, 그 이유가 어느 문장에 드러나나요?</p>
+<p><strong>계산과 해석을 따로 확인해요.</strong> 43.8%는 응답자 48명 중 21명의 비율이에요. 그 수치로 참석자 전체의 의견까지 알 수 있을까요?</p>
 <div class="qr-panel">
 <p><a href="https://joygram.github.io/sejong-forum-lecture-1/prompt-refine.html"><img role="img" aria-label="같은 채팅에서 쓸 보완 요청 복사" data-src="data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAcIAAAHCAQAAAABUY/ToAAAEL0lEQVR4nO1cUW6jQAx9Nkj9JFIP0KOQG/RIqz1SbwBH6QEqwWclIq/smSFJV2iyId2kg98HheCnEPrksT2eIcF16PlKIuDMHDhrsQRn5sBZiyU4MwfOWizBmTlw1mIJzsyBsxZLcGaJb4giatB+jAf0RASMROHSzgz7Oz/tNeCrWApnZiEKtPZnqARo5OyAKtxFO1RyYtz5u82BN8Yck39pBzscCO27ep9mgvzeHUi64K/qR3jafwdfwQlwZg71l2vB+Dyh331A+pdPG8tUSJVQ+3Zu6e82B94ok/Y4qGoUYx1GOpH3GuaHvuc7Lwf/g+05nPn9fqjR0GeEep+plv4VIKCaCM1HLf2+ClanBUn/r+TA24qpIzR+HhYPiPCYukQl8Eo/JPO1AJ8UQ6HGziag31XJVd33admZj+uHWpnidTjTtN68D5pJ07SU9IeszXP7i8AbG8uapJz5IF2oD6nJYHampsjw+lBpSuDVfmhQT6OYS4kRAyCdFolUUtKlkqNrqDQl8NVMRK+CSqJUVCV2w0QjMgU/FH2TnriGSlQCrx/LZBZIEpJFRu0cLdkwZuOba6hEJfDq+tBIqpdDbSVqQAuN/W4QwrjT2vUu5GWE5lDLT/yd7MxvH8ua6IeSp7EAaFKDmJwdQ2z3QxeCN+WHCKgnagWg9r2egPFZwlwHcCCVjgQX1O/v+rTszIfPy6qQiP2d6k8prbeKtedlF4E3wkRK4WMQfczjj61DEj+LwbbXh4pUAq+Ph6YwM29qikXFs1myVGN0P1SoEni1HxItA6VpjqNvEjt0xwHN+xhLVQKvrzEilaitDGS3kppOqthHhXkvbGFK4PUxNWLfa8jo9cx8U2dGc4zk82XFKoFvUh+SNLUaK0WhnQhnkvI6dalK4JvMdchxmiNEQZMazLMe3oNWtBJ47VxH21mhMR4MBDwJ+tcPqzEqqtBjRD/xd7Iz/0uNsT1Osp5cTmloSzUjj6kvBG9vLEOsU8+LEueORkMUl8+XFaoEvsU6V8yO568bg4ZHJx2NntuXpwS+xVgmYSIjtQmdloaaudva/VCpSuD1deqI1AubuhfbdPll0b3XGEtTAt9s3w/YYqCAtNRe1waFVhD7zPf9KFgJK5it+RarAOneMbSrhIie5mkOXT8dBrS4e8MP/Z1XgK8hbXvfj9Ol9pMuTwTol4orbEeEStwPFa2EGzBb+SSTT9wnpvkk+U22Z4OG3Tag3fo7LwZfbvoFzvz+nvwEsU78tjvUQPNBuhMRqB2eJ6AZQG03R0v+X8mBN7rvB3SFh/RUSZzSGLWzWtfgY7RG6909n5ad+bga6oNiqrhjTCu6D9rbk3bix4lXsnC6f9EFQnd7WnbmA74h8j3OM+CcwSKcmQNnLZbgzBw4a7EEZ+bAWYslODMHzloswZk5cNYCG2f+AY3KZ0BGFJXnAAAAAElFTkSuQmCC" alt="같은 채팅에서 쓸 보완 요청 복사" width="175"></a></p>
 </div>
 <aside class="notes">
-<p>첫 보고서를 받은 대화에 두 번째 요청을 붙인다. 두 출력의 수치, 출처, 겹침 설명을 대조한다. 처음부터 들어 있던 내용은 그대로 인정한다. 반복 입력할 때 생길 수 있는 누락은 가능성으로 다루고 각자 실제 빠진 내용만 짚는다.</p>
+<p>통계 검토 결과에서 응답을 전체 참석자에게 일반화해도 되는지가 쟁점으로 나왔을 때는 “참석자 전체 기준으로 보여 줘”라고 물을 수 있다. 이때 전체 80명 중 짧다고 응답한 21명, 나머지 응답자 27명, 미응답 32명을 구분한다. 43.8%는 21/48로 응답자 기준이다.</p>
 <style type="text/css">
 span.MJX_Assistive_MathML {
 position:absolute!important;
