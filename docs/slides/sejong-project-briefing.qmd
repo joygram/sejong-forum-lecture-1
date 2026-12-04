@@ -251,8 +251,16 @@ QR에서 조건과 요청을 함께 복사한다. 조건을 주기 전과 후에
 
 ## 마무리하며 {.forum-qr-practice}
 
-::: {.qr-panel}
-[![포럼 의사결정 사이트 QR 코드](assets/qr-final-demo.png){width=180px}](https://forum.keenstrawberry16.chatgpt.site)
+::: {.qr-panel .closing-qr}
+
+[![포럼 데모 QR 코드](assets/qr-final-demo.png){width=144px}](https://forum.keenstrawberry16.chatgpt.site)
+
+**포럼 데모**
+
+[![GitHub 저장소 메인 QR 코드](assets/qr-final-github.png){width=144px}](https://github.com/joygram/sejong-forum-lecture-1)
+
+**GitHub 저장소 메인**
+
 :::
 
 **무엇을 맡겼나요?**　정보 분석과 선택지 계산은 AI에게 보강을 맡겼어요. 빠진 자료를 채우는 일과 선택은 사람이 했어요.
@@ -262,8 +270,6 @@ QR에서 조건과 요청을 함께 복사한다. 조건을 주기 전과 후에
 1. **보고서 불러오기**　보고서 파일을 올리거나 준비된 예시 데이터를 불러와 검토해요.
 2. **조정 시간 선택**　일반 발표에서 질의응답으로 몇 분을 옮길지 정하고, 현행안과 비교해요.
 3. **판단할 지점 확인**　미리 찾아 둔 논문과 운영 사례를 바탕으로, 사이트가 확인할 조건과 질문을 출처와 함께 제안해요.
-
-[포럼 데모 열기](https://forum.keenstrawberry16.chatgpt.site)　 [GitHub 저장소 메인](https://github.com/joygram/sejong-forum-lecture-1)
 
 ::: {.notes}
 예시 데이터를 불러온 뒤 조정 시간을 바꾸며 현행안과 비교한다. 미리 조사한 논문과 운영 사례를 근거로 어떤 판단 지점이 제안되는지 보여 준다. 자료의 출처와 이 포럼에 적용할 때의 한계를 확인하고, 최종안과 이유는 사람이 정한다.

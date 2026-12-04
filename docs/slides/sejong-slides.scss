@@ -206,3 +206,6 @@ body {background:var(--paper);}
 .reveal .instruction-example table col:last-child { width: 72% !important; }
 .reveal .instruction-example table :is(th, td):first-child { width: 28%; }
 .reveal .instruction-example > p { max-width: 86%; }
+
+.reveal .forum-qr-practice .closing-qr img { width: 144px; height: 144px; margin: 0; }
+.reveal .forum-qr-practice .closing-qr p { margin: 4px 0; }
