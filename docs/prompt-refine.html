@@ -4,21 +4,33 @@
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <title>실습 2. 근거가 보이도록 보완하기</title>
 <link rel="stylesheet" href="prompt.css">
+<style>
+#revision { display: none; }
+main:has(#revision:target) #diagnose { display: none; }
+#revision:target { display: block; }
+</style>
 <main>
 <p class="step">실습 2 / 5　정보 분석을 AI에게 보강하게 하기</p>
 <h1>근거가 보이도록 보완하기</h1>
 <p class="where"><strong>어디에</strong>　실습 1에서 첫 보고서를 받은 <strong>같은 채팅</strong></p>
 
+<section id="diagnose">
+<h2>어디가 부족한지 짚기</h2>
+<p>첫 보고서를 받은 같은 채팅에 그대로 붙여 넣으세요.</p>
+<label for="diagnose-text">부족한 부분을 짚는 요청</label>
+<textarea id="diagnose-text" data-prompt="diagnose" rows="4"></textarea>
+<button type="button">요청문 복사</button><span role="status"></span>
+<nav><a href="prompt-first.html">← 이전: 첫 보고서</a><a href="prompts.html">전체 실습</a><a href="#revision">다음: 보고서 보완 →</a></nav>
+</section>
+
+<section id="revision">
+<h2>보고서 보완하기</h2>
 <label for="refine">보완 요청</label>
 <textarea id="refine" data-prompt="refine" rows="9"></textarea>
 <button type="button">요청문 복사</button><span role="status"></span>
 
 <h2>수정본에서 찾아보세요</h2>
-<ul class="check">
-<li>두 막대가 같은 분모(48명)로 그려졌나요? 아래와 비슷한 모양이면 돼요.</li>
-</ul>
-<pre>사례 분석 유익  ███████████████░░░░░  36/48 (75%)
-질의응답 짧음   █████████░░░░░░░░░░░  21/48 (44%)</pre>
+<p>막대 전체가 참석자 80명인가요? 짧다고 답한 21명, 나머지 응답자 27명, 미응답자 32명이 구분되나요? 43.8%의 분모가 응답자 48명인지 확인하세요.</p>
 <ul class="check">
 <li>첫 보고서에 없던 문장은 무엇인가요?</li>
 <li>“더 확인할 자료”에 현재 편성표가 나오나요?</li>
@@ -26,7 +38,8 @@
 </ul>
 <p>첫 보고서에 이미 있던 내용은 그대로 인정하세요. 달라진 문장만 짚으면 됩니다.</p>
 
-<nav><a href="prompt-first.html">← 실습 1</a><a href="prompt-project.html">실습 3 →</a></nav>
+<nav><a href="#diagnose">← 이전: 부족한 점 짚기</a><a href="prompts.html">전체 실습</a><a href="prompt-project.html">다음: 실습 3 →</a></nav>
+</section>
 </main>
-<script src="prompt.js"></script>
+<script src="prompt.js?v=first-question"></script>
 </html>
